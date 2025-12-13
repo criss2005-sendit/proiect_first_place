@@ -14,5 +14,5 @@ yarn-error.log*
 .vscode/
 
 # Move build outputs
-polymarket_move/build/
-polymarket_move/traces/
+move/prediction_market/build/
+move/prediction_market/traces/
